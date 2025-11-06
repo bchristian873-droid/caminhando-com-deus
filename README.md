@@ -1,0 +1,1 @@
+Ticket app gratuito. Instruções no ficheiro README dentro do zip.
